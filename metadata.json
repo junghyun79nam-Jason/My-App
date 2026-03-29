@@ -1,0 +1,7 @@
+{
+  "name": "Family-Trip Architect",
+  "description": "AI-기반 대가족 해외여행 통합 플래너: 유동적 가족 구성원과 예산 시나리오를 반영한 지능형 여행 설계 도구",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
